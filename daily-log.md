@@ -1441,3 +1441,16 @@ Entanglement is central to protocols such as quantum teleportation, superdense c
 **Tags:** `quantum-computing`, `entanglement`, `quantum-information`
 
 ---
+
+## 2026-11-28
+
+### Computer Architecture — CPU Cache Locality
+
+Programs tend to access memory locations that are close to recently accessed locations or reuse recently accessed data. This is known as spatial and temporal locality.
+
+**Why it matters:**  
+Modern processors exploit locality through multiple levels of cache to reduce the effective cost of memory access.
+
+**Tags:** `architecture`, `CPU`, `cache`
+
+---
