@@ -1493,3 +1493,16 @@ Understanding measurement is essential because quantum algorithms ultimately nee
 **Tags:** `quantum-computing`, `measurement`, `quantum-mechanics`
 
 ---
+
+## 2026-12-03
+
+### Algorithms — Binary Search
+
+Binary search repeatedly divides a sorted search interval in half, eliminating approximately half of the remaining candidates after each comparison.
+
+**Why it matters:**  
+Its logarithmic time complexity makes it dramatically more scalable than linear search for large sorted datasets.
+
+**Tags:** `algorithms`, `search`, `complexity`
+
+---
