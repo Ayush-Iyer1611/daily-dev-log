@@ -1506,3 +1506,16 @@ Its logarithmic time complexity makes it dramatically more scalable than linear 
 **Tags:** `algorithms`, `search`, `complexity`
 
 ---
+
+## 2026-12-04
+
+### Quantum Computing — Quantum Error Mitigation
+
+Quantum error mitigation attempts to reduce the effect of noise in computation results without necessarily performing full fault-tolerant error correction.
+
+**Why it matters:**  
+QEM is particularly relevant to noisy intermediate-scale quantum devices where hardware noise remains significant.
+
+**Tags:** `quantum-computing`, `QEM`, `NISQ`
+
+---
