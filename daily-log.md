@@ -1545,3 +1545,16 @@ This lightweight branching model enables parallel development and experimentatio
 **Tags:** `git`, `branches`, `version-control`
 
 ---
+
+## 2026-12-07
+
+### Quantum Computing — Quantum Entanglement
+
+Entanglement occurs when the joint state of multiple quantum systems cannot be described as independent states of the individual systems.
+
+**Why it matters:**  
+Entanglement is central to protocols such as quantum teleportation, superdense coding, and many quantum algorithms.
+
+**Tags:** `quantum-computing`, `entanglement`, `quantum-information`
+
+---
