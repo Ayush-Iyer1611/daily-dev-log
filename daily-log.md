@@ -1623,3 +1623,16 @@ It provides isolation, simplifies memory management, and allows systems to use s
 **Tags:** `operating-systems`, `memory`, `OS`
 
 ---
+
+## 2026-12-15
+
+### Git — Git Commits
+
+A Git commit records a snapshot of tracked project state along with metadata such as its author, timestamp, message, and parent commit.
+
+**Why it matters:**  
+Understanding commits as snapshots rather than simple diffs makes Git's branching and history model much easier to reason about.
+
+**Tags:** `git`, `version-control`, `software-engineering`
+
+---
