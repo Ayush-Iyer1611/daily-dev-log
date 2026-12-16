@@ -1636,3 +1636,16 @@ Understanding commits as snapshots rather than simple diffs makes Git's branchin
 **Tags:** `git`, `version-control`, `software-engineering`
 
 ---
+
+## 2026-12-16
+
+### Operating Systems — Virtual Memory
+
+Virtual memory provides processes with an abstraction of a large, private address space while the operating system and hardware map virtual addresses onto physical memory.
+
+**Why it matters:**  
+It provides isolation, simplifies memory management, and allows systems to use storage as an extension of physical memory.
+
+**Tags:** `operating-systems`, `memory`, `OS`
+
+---
