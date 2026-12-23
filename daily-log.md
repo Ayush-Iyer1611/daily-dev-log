@@ -1727,3 +1727,16 @@ Its logarithmic time complexity makes it dramatically more scalable than linear 
 **Tags:** `algorithms`, `search`, `complexity`
 
 ---
+
+## 2026-12-23
+
+### Operating Systems — Process vs Thread
+
+A process is an independent execution environment with its own address space, while threads within a process share that process's memory resources.
+
+**Why it matters:**  
+Understanding this distinction is fundamental to concurrency, scheduling, and application architecture.
+
+**Tags:** `operating-systems`, `threads`, `processes`
+
+---
