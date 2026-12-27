@@ -1779,3 +1779,16 @@ QEM is particularly relevant to noisy intermediate-scale quantum devices where h
 **Tags:** `quantum-computing`, `QEM`, `NISQ`
 
 ---
+
+## 2026-12-27
+
+### Algorithms — Big-O Complexity
+
+Big-O notation describes an asymptotic upper bound on how the resource requirements of an algorithm grow as its input size increases.
+
+**Why it matters:**  
+Complexity analysis provides a common language for comparing algorithmic scalability.
+
+**Tags:** `algorithms`, `complexity`, `computer-science`
+
+---
