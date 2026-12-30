@@ -1818,3 +1818,16 @@ Understanding commits as snapshots rather than simple diffs makes Git's branchin
 **Tags:** `git`, `version-control`, `software-engineering`
 
 ---
+
+## 2026-12-30
+
+### Quantum Computing — Quantum Error Mitigation
+
+Quantum error mitigation attempts to reduce the effect of noise in computation results without necessarily performing full fault-tolerant error correction.
+
+**Why it matters:**  
+QEM is particularly relevant to noisy intermediate-scale quantum devices where hardware noise remains significant.
+
+**Tags:** `quantum-computing`, `QEM`, `NISQ`
+
+---
