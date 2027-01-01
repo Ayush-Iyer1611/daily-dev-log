@@ -1844,3 +1844,16 @@ ZNE is one of the major techniques used to extract more useful information from 
 **Tags:** `quantum-computing`, `QEM`, `ZNE`
 
 ---
+
+## 2027-01-01
+
+### Git — Git Commits
+
+A Git commit records a snapshot of tracked project state along with metadata such as its author, timestamp, message, and parent commit.
+
+**Why it matters:**  
+Understanding commits as snapshots rather than simple diffs makes Git's branching and history model much easier to reason about.
+
+**Tags:** `git`, `version-control`, `software-engineering`
+
+---
