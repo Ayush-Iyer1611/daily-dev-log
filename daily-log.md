@@ -1857,3 +1857,16 @@ Understanding commits as snapshots rather than simple diffs makes Git's branchin
 **Tags:** `git`, `version-control`, `software-engineering`
 
 ---
+
+## 2027-01-02
+
+### Algorithms — Big-O Complexity
+
+Big-O notation describes an asymptotic upper bound on how the resource requirements of an algorithm grow as its input size increases.
+
+**Why it matters:**  
+Complexity analysis provides a common language for comparing algorithmic scalability.
+
+**Tags:** `algorithms`, `complexity`, `computer-science`
+
+---
